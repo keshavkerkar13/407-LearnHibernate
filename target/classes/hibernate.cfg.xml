@@ -1,0 +1,23 @@
+<hibernate-configuration>
+  <session-factory>
+    <property name="connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+    
+    <!-- JDBC URL with createDatabaseIfNotExist -->
+    <property name="connection.url">
+			jdbc:mysql://localhost:3306/?createDatabaseIfNotExist=true</property>
+    
+    <property name="connection.username">root</property>
+    <property name="connection.password">root</property>
+    <property name="dialect">org.hibernate.dialect.MySQL8Dialect</property>
+    
+    <!-- Show SQL for debugging -->
+    <property name="show_sql">true</property>
+    <property name="format_sql">true</property>
+    
+    <!-- Hibernate auto table creation -->
+    <property name="hbm2ddl.auto">update</property>
+    
+    <!-- Entity mappings -->
+   
+  </session-factory>
+</hibernate-configuration>
